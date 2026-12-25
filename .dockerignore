@@ -1,0 +1,11 @@
+.env*
+.git
+vendor
+node_modules
+storage
+bootstrap/cache
+database/*.sqlite*
+database/*.sql
+*.zip
+auth.json
+public/storage
